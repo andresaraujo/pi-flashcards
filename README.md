@@ -2,6 +2,8 @@
 
 A [Pi coding agent](https://github.com/badlogic/pi-mono) extension that generates flashcards from your coding conversations to help you learn and retain key information.
 
+![pi-flashcards demo](./pi-flashcards.png)
+
 With this extension, you can run `/flashcards` after a coding session and the agent will analyze the conversation to create study cards covering key concepts, code patterns, decisions, and gotchas discussed.
 
 ## Installation
