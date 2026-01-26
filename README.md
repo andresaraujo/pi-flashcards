@@ -8,18 +8,18 @@ With this extension, you can run `/flashcards` after a coding session and the ag
 
 ## Installation
 
-Copy the extension to your Pi extensions directory:
+Install using the `pi` CLI:
 
 ```bash
-mkdir -p ~/.pi/agent/extensions/pi-flashcards
-curl -o ~/.pi/agent/extensions/pi-flashcards/index.ts \
-  https://raw.githubusercontent.com/andresaraujo/pi-flashcards/main/index.ts
+pi install git:github.com/andresaraujo/pi-flashcards
 ```
 
-Or clone the repo:
+Or install from a local clone for development:
 
 ```bash
-git clone https://github.com/andresaraujo/pi-flashcards ~/.pi/agent/extensions/pi-flashcards
+git clone https://github.com/andresaraujo/pi-flashcards
+cd pi-flashcards
+pi install .
 ```
 
 Restart Pi to load the extension.
@@ -30,20 +30,11 @@ After restarting Pi, the `/flashcards` command should be available. Type `/flash
 
 ### Updating
 
-If you used curl:
+To update the package:
 
 ```bash
-curl -o ~/.pi/agent/extensions/pi-flashcards/index.ts \
-  https://raw.githubusercontent.com/andresaraujo/pi-flashcards/main/index.ts
+pi update
 ```
-
-If you cloned:
-
-```bash
-cd ~/.pi/agent/extensions/pi-flashcards && git pull
-```
-
-Restart Pi after updating.
 
 ## Usage
 

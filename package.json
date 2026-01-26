@@ -1,0 +1,10 @@
+{
+  "name": "pi-flashcards",
+  "version": "1.0.0",
+  "description": "A Pi coding agent extension that generates flashcards from your coding conversations.",
+  "type": "module",
+  "keywords": [
+    "pi-package"
+  ],
+  "license": "MIT"
+}
